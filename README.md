@@ -1,4 +1,6 @@
-e using a public SMS spam dataset. The pipeline performs data preprocessing, model training, evaluation, and deployment through a REST API.
+# SMS Spam Detection REST API
+
+This project implements a simple machine learning model pipeline using a public SMS spam dataset. The pipeline performs data preprocessing, model training, evaluation, and deployment through a REST API.
 
 The model classifies SMS messages as either:
 
